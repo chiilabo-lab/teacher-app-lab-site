@@ -1,0 +1,64 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="昨年度の時間割と今年度の資料、AIとJSON、いつもの時間割アプリを組み合わせて３学期11週分のたたき台を作った実践記録。"><meta name="theme-color" content="#ccecf8"><title>３学期の時間割11週分。AIとアプリで、先の見通しを。｜先生のちいさなアプリ実験室</title><link rel="stylesheet" href="../../assets/css/site.css"><link rel="stylesheet" href="../../assets/css/timetable-story.css"><script src="../../assets/js/main.js" defer></script><style>.workflow-diagram{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;justify-content:center;margin:1.3rem 0;padding:1rem;background:#e7f6f8;border-radius:1rem}.workflow-diagram span{flex:1;min-width:8rem;text-align:center;font-weight:700;border-radius:.75rem;padding:.8rem;background:#fff;border:1px solid #9dd7df;line-height:1.55}.workflow-diagram b{color:#17768e;font-size:1.4rem}.workflow-example{border:1px solid #b7dce5;border-radius:.75rem;background:#f5fbfc;padding:1rem;margin:1rem 0}.workflow-example summary{font-weight:700;cursor:pointer}.story-body li{margin:.45rem 0}.story-reflection{margin:1.8rem 0}@media(max-width:620px){.workflow-diagram{flex-direction:column;align-items:stretch}.workflow-diagram b{transform:rotate(90deg);text-align:center}}
+.term-visual{margin:1.4rem 0;padding:clamp(1rem,3vw,1.8rem);border-radius:1.35rem;background:linear-gradient(145deg,#d9f3f0,#ade3ef);border:1px solid #92ced9;overflow:hidden;text-align:left}
+.term-visual__title{display:flex;gap:1rem;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:1rem;color:#133e52}
+.term-visual__title p{margin:0;font-weight:900;font-size:clamp(1.35rem,4vw,2.2rem);line-height:1.45}
+.term-visual__title strong{font-size:1.65em;color:#d65b2a;line-height:1}
+.term-visual__title span{font-size:.9rem;display:block;font-weight:700;color:#165e79;margin-top:.35rem}
+.term-visual__title img{width:88px;height:88px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 4px 14px #165e7926}
+.term-weeks{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.65rem;max-width:100%}
+.term-week{background:#fff;padding:.4rem;border-radius:.6rem;box-shadow:0 2px 6px #165e7918;min-width:0}
+.term-week b{display:block;text-align:center;background:#165e79;border-radius:.3rem;color:#fff;font-size:clamp(.78rem,2.3vw,1rem);line-height:1.5;white-space:nowrap}
+.term-week__cells{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:3px;margin-top:.4rem}
+.term-week__cells i{height:clamp(8px,1.5vw,14px);border-radius:2px;background:#d4eaf5}
+.term-week__cells i:nth-child(4n+2){background:#f6d4bd}.term-week__cells i:nth-child(4n+3){background:#d9edbf}.term-week__cells i:nth-child(4n+4){background:#ffe6a0}
+.term-visual figcaption{margin:.8rem 0 0;font-size:.84rem;color:#24576a;line-height:1.6}
+@media(max-width:620px){.term-weeks{grid-template-columns:repeat(3,minmax(0,1fr));gap:.45rem}.term-visual__title{gap:.5rem;flex-wrap:nowrap}.term-visual__title img{width:64px;height:64px;flex-shrink:0}.term-visual__title p{font-size:1.28rem}.term-visual__title span{font-size:.78rem}}
+</style></head><body><a class="skip-link" href="#main">本文へ移動</a><header class="site-header">
+    <div class="container site-header__inner">
+      <a class="brand" href="../../index.html"><img class="brand__image" src="../../assets/images/panda-lab.png" alt=""><span class="brand__text"><span class="brand__sub">TEACHER'S SMALL LAB</span><span class="brand__name">先生のちいさなアプリ実験室</span><span class="brand__tagline">教室から、ひとつずつ。</span></span></a>
+      <button class="nav-toggle" type="button" aria-controls="main-navigation" aria-expanded="false" data-nav-toggle>メニュー</button>
+      <nav class="site-nav" id="main-navigation" aria-label="メインナビゲーション" data-navigation data-open="false">
+        <a href="../../index.html">ホーム</a><a href="../../apps/index.html">アプリ</a><a href="../../materials/index.html">教材</a><a href="../index.html" aria-current="page">ノート</a><a href="../../essays/index.html">エッセイ</a><a href="../../labs/index.html">実験室</a><a href="../../profile/index.html">プロフィール</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="timetable-story"><div class="container breadcrumbs"><ol><li><a href="../../index.html">ホーム</a></li><li><a href="../index.html">ノート</a></li><li aria-current="page">３学期の時間割11週分</li></ol></div><header class="story-hero"><div class="story-width">
+<p class="eyebrow">ちいラボの実践記録｜AI活用・時間割</p>
+<h1>３学期の時間割11週分。<br>AIとアプリで、先の見通しを。</h1>
+<p class="story-lead">冬休み、３学期の時間割のたたき台が、あっという間にできました。</p>
+<p>１月から３月まで。授業だけでなく、学校行事、テスト、特別教室の割り当て、持ち物の連絡も考えなくてはなりません。今回は、これまで使ってきた時間割アプリとAI（Codex）を組み合わせて、学期全体の案を作りました。</p>
+<figure class="term-visual" aria-label="11週分の時間割がそろったイメージ"><div class="term-visual__title"><p>一気に、<br><strong>11週分</strong>できた！<span>AIと一緒に、３学期の見通しをつくる</span></p><img src="../../assets/images/panda-lab.png" alt=""></div><div class="term-weeks" aria-label="第1週から第11週まで"><div class="term-week"><b>第1週</b><div class="term-week__cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="term-week"><b>第2週</b><div class="term-week__cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="term-week"><b>第3週</b><div class="term-week__cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="term-week"><b>第4週</b><div class="term-week__cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="term-week"><b>第5週</b><div class="term-week__cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="term-week"><b>第6週</b><div class="term-week__cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="term-week"><b>第7週</b><div class="term-week__cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="term-week"><b>第8週</b><div class="term-week__cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="term-week"><b>第9週</b><div class="term-week__cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="term-week"><b>第10週</b><div class="term-week__cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div><div class="term-week"><b>第11週</b><div class="term-week__cells" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div></div><figcaption>時間割案が11週分そろったイメージです（説明用の図・実際の校内資料は使用していません）。</figcaption></figure>
+<ul class="story-highlights" aria-label="今回の実践"><li><strong>11週分</strong><span>３学期の時間割案</span></li><li><strong>13件</strong><span>テスト予定と範囲を整理</span></li><li><strong>16項目</strong><span>学校で確認することを明確に</span></li></ul>
+<div class="story-actions"><a class="button button--primary" href="#steps">実践の流れを読む ↓</a></div>
+<p class="story-meta">2026年12月｜１年生・時間割づくりの実践</p></div></header>
+<article class="story-width story-body" id="steps">
+<aside class="story-note"><strong>これは、私が毎週使っている非公開の自分用アプリでの実践記録です。</strong><p>AIにすべて任せるのではなく、私が考えたことを伝え、確認しながら一緒に作ってきた記録です。自分の環境でAIを活用するヒントとして、実際の流れを紹介します。学校名、児童の情報、校内資料や実際のテスト問題は掲載しません。</p></aside>
+<section class="story-reflection"><p class="story-kicker">STEP 1</p><h2>昨年度の時間割を土台にする</h2><p>まず、昨年度の時間割を参考にしました。どの時期にどの単元を学習し、どんな持ち物や連絡が必要だったか。これまでの記録を生かせば、一から考えなくてもよくなります。</p><p>これまでも、昨年度の時間割のPDFなどをAIと整理し、自分のアプリで読み込める形式（JSON）に整える方法を試してきました。私が使っているアプリの保存形式に合わせて進める、という使い方です。</p></section>
+<section class="story-reflection"><p class="story-kicker">STEP 2</p><h2>今年度の資料と、私の考えを渡す</h2>
+<p>昨年度と今年度は同じではありません。今年の条件を、AIに伝えました。</p>
+<ul><li>今年度の１〜３月の学校行事予定表</li><li>教育課程や教科の年間指導計画</li><li>国語・算数などのテストの予定と写真</li><li>特別教室の割り当て表</li><li>私の手書きメモ（授業の進め方、準備物、行事や家庭への連絡など）</li></ul>
+<p>例えば、図工の材料や道具、冬の学習に必要な服装、参観授業に向けた準備も、時間割をつくるときに一緒に考えました。情報を入れる際は、学校のルールを守り、個人情報などを含まない形にします。</p></section>
+<section class="story-reflection"><p class="story-kicker">STEP 3</p><h2>AIの案を、いつものアプリへ</h2><p>AIと相談し、昨年度の流れを参考にしながら今年度の１週間ずつの案を作ります。次に、いつもの時間割アプリで使えるJSONデータに整えてもらいました。アプリに読み込めば、また自分で編集できます。</p>
+<div class="workflow-diagram" aria-label="資料から時間割へ"><span>昨年度の時間割<br>＋今年度の資料</span><b aria-hidden="true">→</b><span>AI・Codex<br>整理／JSON作成</span><b aria-hidden="true">→</b><span>時間割アプリ<br>読み込み／編集</span></div>
+<p>今回までのデータを上書きして消してしまわないよう、変更前のJSONをバックアップします。</p>
+<details class="workflow-example"><summary>AIに伝えたこと（実践を整理した例）</summary><p>昨年度を参考にしながら、今年度の行事・学習計画を確認すること。私が使っているアプリの形式に合わせて、既存の週や設定、手直しを残すこと。まだ確定していない予定は勝手に決めず、確認一覧にすること。テスト予定や準備物、家庭への連絡も整理すること。</p><p class="story-caption">実際のやりとりの内容を整理した例です。公開試験版にこのまま入力して時間割を作れるわけではありません。</p></details>
+</section>
+<section class="story-reflection"><p class="story-kicker">STEP 4</p><h2>資料を照らし合わせ、修正を重ねる</h2>
+<p>たたき台ができた後も、AIに「ここは違う」「この予定も入れて」と伝え、修正しました。私が使うアプリのデータを更新して、また確認する。その繰り返しです。</p>
+<ul><li>テストは国語・算数・漢字の計13件。原本と照らし合わせ、実施予定や教科書のページ範囲、事前予告を確認。</li><li>図書室の割り当てと図書ボランティアの日を確認し、冬休みの本を返す日を調整。</li><li>体育館の割り当てが重なる可能性がある日は、確認事項として保留。</li><li>学習の進み具合や正式な行事時程によって変わるものは、確認できたところから修正。</li></ul>
+<p>未確定の予定は、月ごとに16項目の確認一覧に整理しました。AIに決めてもらうのではなく、学校で確認することが見えるようにしたのです。</p></section>
+<section class="story-reflection"><p class="story-kicker">STEP 5</p><h2>アプリで表裏を確認し、PDFに</h2><p>３学期全11週分の時間割案を、両面印刷できるA4判の合冊PDFにしました。今回は21ページです（両面印刷の調整用の白紙１ページを含みます）。従来版の全31週のデータも保持して、最新版と復元用の控えを残しました。</p><p>実際に配付する前には、学校の正式な予定、授業の進度、テストの範囲や下校時刻を、その都度確認します。</p></section>
+<section class="story-reflection"><p class="story-kicker">余裕が生まれた！</p><h2>あとは、出す前に見直すだけ！</h2><p>すべてが決まったわけではありません。でも、３学期11週分がそろったので、もう一から作る必要はありません。あとは学校の正式な予定や学習の進み具合に合わせて、配付する前に見直し、必要なところを直していきます。</p><p>今まで積み重ねてきた時間割を生かし、AIと相談しながら、いつものアプリに戻って自分で直す。AIに完成させてもらうというより、私が考え、判断するための土台をつくってもらう使い方です。</p><p>同じアプリでなくても、手元の資料を生かしてAIと整理し、自分で見直せる形に戻すという考え方が、先生方の時間割づくりのヒントになればうれしいです。</p><p class="story-cycle">教室から、ひとつずつ。</p></section>
+<div class="story-end"><a class="button button--primary" href="../timetable-weekly-workflow/index.html">時間割アプリのこれまでの実践を読む →</a><a class="story-text-link" href="../../apps/timetable/about.html">自分用アプリと試験掲載版の違いを見る →</a><p class="story-caption">今回の自分用アプリは非公開です。HPの安全な試験掲載版は保存・読み込み・自動作成を停止しているため、この記事と同じ操作はできません。</p></div><p class="story-back"><a href="../index.html">← ちいラボノートへ戻る</a></p>
+</article></main><footer class="site-footer">
+    <div class="container">
+      <div class="site-footer__grid">
+        <div class="flow"><h2>先生のちいさなアプリ実験室</h2><p class="site-footer__brand-copy">教室から、ひとつずつ。</p><p>教室と職員室から生まれたアイデアを、ちいさく試し、育てています。</p></div>
+        <div><h3>5つの入口</h3><ul class="site-footer__links"><li><a href="../../apps/index.html">アプリ</a></li><li><a href="../../materials/index.html">教材</a></li><li><a href="../../notes/index.html">ノート</a></li><li><a href="../../essays/index.html">エッセイ</a></li><li><a href="../../labs/index.html">実験室</a></li></ul></div>
+        <div><h3>ご案内</h3><ul class="site-footer__links"><li><a href="../../profile/index.html">プロフィール</a></li><li><a href="../../contact/index.html">お問い合わせ</a></li><li><a href="../../privacy/index.html">プライバシー</a></li></ul></div>
+      </div>
+      <p class="site-footer__bottom">© <span data-current-year>2026</span> 先生のちいさなアプリ実験室　※現在は試作公開中です。</p>
+    </div>
+  </footer>
+</body></html>
