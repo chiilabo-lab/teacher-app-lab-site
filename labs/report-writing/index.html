@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="１年生向けの道徳・総合所見アプリを作成し、操作を試しながら改良しています。アプリ本体は非公開で、実験の記録を紹介します。">
+  <meta name="description" content="１年生向けに始めた道徳・総合所見アプリを、学年・出版社の選択や保存・再開の改善を重ねて育てています。アプリ本体は非公開で、実験の記録を紹介します。">
   <meta name="theme-color" content="#ccecf8">
   <title>所見づくり実験室｜先生のちいさなアプリ実験室</title>
   <link rel="stylesheet" href="../../assets/css/site.css?v=20260802-pc-mode-header-readable">
@@ -41,11 +41,11 @@
         <div class="lab-hero__copy flow">
           <div class="status-row">
             <span class="experiment-status experiment-status--prototype">試行・改良中</span>
-            <span class="version-badge">Ver.0.2</span>
+            <span class="version-badge">Ver.0.7.2</span>
           </div>
           <p class="eyebrow">Report-writing laboratory</p>
           <h1>所見づくり実験室</h1>
-          <p>１年生向けに、実際に操作できる道徳・総合所見のアプリを作りました。現在は、自分で試しながら使いやすさを確かめ、少しずつ改良しているところです。所見を自動で完成させるのではなく、先生が子どもの姿を振り返り、自分の言葉を選ぶ時間を支える実験です。アプリ本体は一般公開せず、ここでは開発・試行の記録を紹介しています。</p>
+          <p>１年生向けに始めた道徳・総合所見のアプリ。学年・出版社を選べるようにし、保存・再開の仕組みを改良してVer.0.7.2になりました。自分の作業環境で架空データによる動作確認を重ね、普段使う試作品にも反映しました。所見を自動で完成させるのではなく、先生が子どもの姿を振り返り、自分の言葉を選ぶ時間を支える実験です。アプリ本体は一般公開せず、ここでは開発・試行の記録を紹介しています。</p>
           <div class="lab-hero__actions">
             <a class="button button--primary" href="#journey">実験の流れを見る <span aria-hidden="true">↓</span></a>
             <span class="participation-pending">参加フォーム準備中</span>
@@ -54,11 +54,11 @@
 
         <aside class="lab-hero__summary" aria-label="所見づくり実験室の現在の情報">
           <dl>
-            <div><dt>現在地</dt><dd>１年生向けアプリを作成・試行中</dd></div>
+            <div><dt>現在地</dt><dd>学年・出版社の選択と保存・再開を改良</dd></div>
             <div><dt>公開状態</dt><dd>記録のみ公開・アプリは非公開</dd></div>
-            <div><dt>試作品</dt><dd>Ver.0.2（架空データで動作確認・改良中）</dd></div>
+            <div><dt>試作品</dt><dd>Ver.0.7.2（架空30人分で保存・再開を確認）</dd></div>
             <div><dt>他の先生による利用者テスト</dt><dd>未実施</dd></div>
-            <div><dt>最終更新</dt><dd><time datetime="2026-12-23">2026.12.23</time></dd></div>
+            <div><dt>最終更新</dt><dd><time datetime="2026-12-29">2026.12.29</time></dd></div>
           </dl>
         </aside>
       </div>
@@ -70,7 +70,7 @@
           <div class="safety-notice__mark" aria-hidden="true">!</div>
           <div>
             <h2 id="privacy-title">個人情報を入力しないでください</h2>
-            <p>この試作ページでは、児童名、学校名、学級名、実際の所見文、その他個人を特定できる情報を入力・送信する機能は設けていません。今後の実験でも、個人情報を扱わないことを前提に設計します。</p>
+            <p>この試作ページでは、児童名、学校名、学級名、実際の所見文、その他個人を特定できる情報を入力・送信する機能は設けていません。開発時の検証は架空データのみで行います。実際に利用する場合は学校のルールに従い、学校が認めた端末・保存先を使うことが前提です。児童情報をこのサイトや外部AIに送らないようにしてください。</p>
           </div>
         </div>
       </div>
@@ -97,7 +97,7 @@
           <ul class="lab-checklist">
             <li>先生自身が子どもの姿を振り返ることを中心にする</li>
             <li>機械が作った文章をそのまま使う仕組みにしない</li>
-            <li>個人情報を入力しない設計にする</li>
+            <li>公開・試行の記録に個人情報を載せず、検証には架空データを使う</li>
             <li>便利さだけでなく、言葉を選ぶ過程を大切にする</li>
           </ul>
         </div>
@@ -109,14 +109,14 @@
         <div class="lab-section-heading">
           <p class="eyebrow">Experiment journey</p>
           <h2 id="journey-title">この実験の現在地</h2>
-          <p>現在は「試行・改良中」です。１年生向けのアプリを作成し、架空のデータで実際の操作を確かめながら改良しています。</p>
+          <p>現在は「試行・改良中」です。１年生向けの試作から、学年・出版社を選べる仕組みへ。架空のデータで実際の操作を繰り返し確かめています。</p>
         </div>
         <ol class="lab-journey">
           <li><span class="lab-journey__number">01</span><h3>タネ</h3><p>所見づくりの時間と言葉選びの難しさを整理しました。</p></li>
           <li><span class="lab-journey__number">02</span><h3>試作中</h3><p>目的と安全条件を整理し、道徳と総合所見の試作品を作りました。</p></li>
-          <li aria-current="step"><span class="lab-journey__number">03</span><h3>実験中</h3><p>架空のデータで操作を確かめ、名簿の一括入力や一覧入力を追加しました。</p></li>
+          <li aria-current="step"><span class="lab-journey__number">03</span><h3>実験中</h3><p>一括入力・一覧入力に加え、学年・出版社の選択や保存・再開を改善しました。</p></li>
           <li><span class="lab-journey__number">04</span><h3>公開</h3><p>記録のみ公開しています。アプリ本体の一般公開は未定です。</p></li>
-          <li><span class="lab-journey__number">05</span><h3>改善中</h3><p>操作して気付いたことをもとに改良中です。他の先生の声はまだ集めていません。</p></li>
+          <li><span class="lab-journey__number">05</span><h3>改善中</h3><p>架空30人分で保存・再開を確認し、普段用へ反映しました。他の先生の声はまだ集めていません。</p></li>
         </ol>
       </div>
     </section>
@@ -134,9 +134,9 @@
             <h3>現在決まっていること</h3>
             <ul>
               <li>先生が子どもの姿を振り返る過程を支える実験であること</li>
-              <li>児童名などの個人情報を入力しない設計にすること</li>
+              <li>検証は架空データのみで行い、公開ページには個人情報を入力・送信しないこと</li>
               <li>アプリは非公開のまま、実験の記録を公開すること</li>
-              <li>道徳と総合所見を分けて整理し、文章の字数を確認できる試作品を作ったこと</li>
+              <li>道徳と総合所見を分けて整理し、文章の字数を確認できること</li>
               <li>利用した先生の声を掲載する場合は、許可と匿名化を前提にすること</li>
             </ul>
           </article>
@@ -146,19 +146,34 @@
             <ul>
               <li>実際の機器での操作を繰り返し、使いやすさを確かめること</li>
               <li>材料の選びやすさや文章の整えやすさを確認すること</li>
-              <li>架空データで保存・読込や一覧入力の動作を確認し、さらに改善すること</li>
-              <li>公開方法とバージョン更新の方法</li>
+              <li>校務PCなど、異なる環境での保存・再開を確かめること</li>
+              <li>他の先生による利用者テストと公開方法</li>
             </ul>
           </article>
         </div>
 
         <div class="prototype-placeholder" aria-label="試作品の記録">
           <div class="prototype-placeholder__inner">
-            <p class="prototype-placeholder__label">Prototype Ver.0.2</p>
+            <p class="prototype-placeholder__label">Prototype Ver.0.7.2</p>
             <h3>実際に動くアプリができました。</h3>
-            <p>子どもの姿を振り返り、自分の言葉で所見を書くための、１年生向けの試作品を作りました。道徳と総合所見の材料を整理し、文字数を確認しながら文章を整える仕組みです。時間割アプリと同じように、実際に試して気付いたことをもとに、少しずつ改良しています。架空のデータで操作を確かめ、名簿の一括入力や一覧入力の機能も追加しました。</p>
+            <p>子どもの姿を振り返り、自分の言葉で所見を書くために、まず１年生向けの試作品から始めました。道徳と総合所見の材料を整理し、文字数を確認しながら文章を整える仕組みです。時間割アプリと同じように、実際に試して気付いたことをもとに、少しずつ改良しています。架空のデータで操作を確かめ、名簿の一括入力や一覧入力の機能も追加しました。</p>
             <p>現在は実験の記録のみ掲載しています。アプリ本体は非公開で、他の先生による利用者テストはまだ行っていません。</p>
           </div>
+        </div>
+
+        <div class="lab-note-box flow" id="ver072" style="margin-top:2rem">
+          <p class="eyebrow">2026.12.29｜Ver.0.7.2</p>
+          <h3>作って、試して、直して、また使う。</h3>
+          <p>１年生向けに作った所見アプリを、少しずつ育てています。今回、別の学年でも使いやすいように、学年と道徳の出版社・教科書の版を選べるようにしました。教材候補は一部の組み合わせのみ収録しているので、未収録の教材は手入力で使えるようにしています。</p>
+          <p>実際に操作を試すと、保存できなかったり、作業を再開するときにうまく動かなかったりすることがありました。そこで、AI（Codex）と相談しながら、保存するファイルを明確にし、別のデータを誤って上書きしないよう仕組みを見直しました。</p>
+          <div class="decision-grid" style="grid-template-columns:repeat(auto-fit,minmax(min(100%,15rem),1fr));gap:1rem">
+            <article class="decision-panel"><h4>学年・教材を選ぶ</h4><p>１〜６年生の選択、出版社・教科書の版の設定。自分の授業に合わせて教材名・内容項目を入力できます。</p></article>
+            <article class="decision-panel"><h4>保存して、続きを始める</h4><p>選んだJSONファイルへ自動保存し、同じファイルから作業を再開。旧版データを残し、別名の控えを保存する仕組みも整えました。</p></article>
+            <article class="decision-panel"><h4>架空30人分で確かめる</h4><p>通常の文章と長い文章、空欄を含むデータで保存・再開を確認。Chromeを完全に終了して開き直した後も記録が戻り、追記が保存されることを確かめました。</p></article>
+          </div>
+          <p>自分が普段使うパソコンのChromeで確認し、検証済みのVer.0.7.2を普段用の試作品に反映しました。別の端末や校務PCでの動作、他の先生の使い心地はこれから確かめることです。</p>
+          <p>所見を書き上げるのは、先生自身。道徳の学びや総合・生活の中で見られた子どもの姿を振り返り、字数を確かめながら言葉を選ぶ。その時間を支えるアプリとして、これからも育てていきます。</p>
+          <p><strong>今回もアプリ本体は非公開です。</strong>実験の記録のみ紹介しています。今回の検証と公開記事には、実際の児童情報や所見文を使用していません。</p>
         </div>
 
         <div class="lab-note-box" style="margin-top:2rem">
@@ -171,7 +186,7 @@
         </div>
 
         <div aria-label="１年生向け試作品の画面イメージ" style="display:grid;gap:1.5rem;margin:2rem auto 0;max-width:1120px">
-          <p>試作の構成をもとにした画面イメージです。どちらもVer.0.1作成時の画面イメージ・架空の記入例です。現在の試作品はVer.0.2です。画像からアプリを起動することはできません。</p>
+          <p>試作の構成をもとにした画面イメージです。どちらもVer.0.1作成時の画面イメージ・架空の記入例です。現在の試作品はVer.0.7.2ですが、下の画像は改良前の記録です。画像からアプリを起動することはできません。</p>
           <figure style="margin:0">
             <a href="../../assets/images/report-writing-v01-moral.jpg" target="_blank" rel="noopener"><img src="../../assets/images/report-writing-v01-moral.jpg" width="1440" height="990" loading="lazy" alt="道徳の画面イメージ。左に教材と見取り、右に編集する所見本文と字数。架空データ。" style="display:block;width:100%;height:auto;border:1px solid #cbdcdb;border-radius:12px"></a>
             <figcaption style="margin-top:.6rem;font-weight:700">① 道徳の所見：教材・内容項目・見取りを整理（画面イメージ・架空データ）</figcaption>
@@ -194,7 +209,7 @@
           <ul class="lab-checklist">
             <li>先生が考える時間を奪わず、整理を助ける形になっているか</li>
             <li>文章の長さや表現を無理なく選べるか</li>
-            <li>個人情報を扱わずに試せる設計になっているか</li>
+            <li>架空データで安全に試せるか、学校の利用ルールに沿って使えるか</li>
           </ul>
         </div>
 
@@ -237,6 +252,7 @@
           <p>この実験で試したことや、気付いたこと、改善したことを、ここへ順に記録していきます。</p>
         </div>
         <ul class="experiment-list">
+          <li><time datetime="2026-12-29">2026-12-29</time><span class="experiment-type experiment-type--lab">Ver.0.7.2</span><p>学年・出版社・教科書の版を選べるようにし、自動保存・再開と誤上書き対策を改良。架空30人分でChromeの完全終了・再起動後の復元と追記保存を確認し、普段用の試作品に反映しました。本体は引き続き非公開です。</p></li>
           <li><time datetime="2026-12-23">2026-12-23</time><span class="experiment-type experiment-type--lab">Ver.0.2</span><p>架空のデータでブラウザー上の操作を確認し、名簿の一括入力と一覧入力を追加しました。アプリ本体は引き続き非公開で、試しながら改良しています。</p></li>
           <li><time datetime="2026-12-22">2026-12-22</time><span class="experiment-type experiment-type--lab">Ver.0.1</span><p>１年生向けの道徳・総合所見の試作品を作成しました。使いながら気付いたことを改良につなげていきます（アプリは非公開）。</p></li>
           <li><time datetime="2026-07-31">2026-07-31</time><span class="experiment-type experiment-type--lab">Ver.0.1</span><p>更新履歴を追加し、今後の変更内容を追記できる形にしました。</p></li>
